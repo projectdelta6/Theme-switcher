@@ -18,12 +18,32 @@
 - [ ] Configure the [CODECOV_TOKEN](https://docs.codecov.com/docs/quick-start) secret for automated test coverage reports on PRs
 
 <!-- Plugin description -->
-This Fancy IntelliJ Platform Plugin is going to be your implementation of the brilliant ideas that you have.
+Automatically switches your IDE theme between light and dark based on your MacBook's ambient light sensor (ALS).
 
-This specific section is a source for the [plugin.xml](/src/main/resources/META-INF/plugin.xml) file which will be extracted by the [Gradle](/build.gradle.kts) during the build process.
+### Features
 
-To keep everything working, do not remove `<!-- ... -->` sections. 
+- **Automatic theme switching** — polls the ambient light sensor and switches between your chosen light and dark themes
+- **Configurable themes** — pick any installed theme for light and dark mode
+- **Adjustable threshold** — set the light level that triggers the switch
+- **Hysteresis band** — configurable dead zone around the threshold to prevent rapid toggling when ambient light fluctuates near the boundary
+- **Configurable poll interval** — control how frequently the sensor is read (default: 30 seconds)
+
+### Configuration
+
+Go to **Settings/Preferences** > **Tools** > **ALS Theme Switcher** to configure:
+
+- Light and dark themes
+- Threshold value (the base light level for switching)
+- Hysteresis band (dead zone size)
+- Poll interval
+
+### Requirements
+
+- macOS only (requires access to the built-in ambient light sensor)
+- A pre-compiled `als-reader` native binary must be bundled with the plugin
+
 <!-- Plugin description end -->
+To keep everything working, do not remove `<!-- ... -->` sections.
 
 ## Installation
 

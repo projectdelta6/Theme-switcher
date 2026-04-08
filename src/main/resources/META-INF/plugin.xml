@@ -1,15 +1,17 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.projectdelta6.themeswitcher</id>
-    <name>Theme-switcher</name>
+    <name>ALS Theme Switcher</name>
     <vendor>projectdelta6</vendor>
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
-
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.projectdelta6.themeswitcher.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.projectdelta6.themeswitcher.startup.MyProjectActivity" />
+        <postStartupActivity implementation="com.github.projectdelta6.themeswitcher.startup.AlsStartupActivity"/>
+        <applicationConfigurable
+            parentId="tools"
+            instance="com.github.projectdelta6.themeswitcher.settings.AlsSettingsConfigurable"
+            id="com.github.projectdelta6.themeswitcher.settings.AlsSettingsConfigurable"
+            displayName="ALS Theme Switcher"/>
     </extensions>
 </idea-plugin>
