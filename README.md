@@ -17,6 +17,7 @@
 - [ ] Click the <kbd>Watch</kbd> button on the top of the [IntelliJ Platform Plugin Template][template] to be notified about releases containing new features and fixes.
 - [ ] Configure the [CODECOV_TOKEN](https://docs.codecov.com/docs/quick-start) secret for automated test coverage reports on PRs
 
+To keep everything working, do not remove `<!-- ... -->` sections.
 <!-- Plugin description -->
 Automatically switches your IDE theme between light and dark based on your MacBook's ambient light sensor (ALS).
 
@@ -43,7 +44,6 @@ Go to **Settings/Preferences** > **Tools** > **ALS Theme Switcher** to configure
 - A pre-compiled `als-reader` native binary must be bundled with the plugin
 
 <!-- Plugin description end -->
-To keep everything working, do not remove `<!-- ... -->` sections.
 
 ## Installation
 
